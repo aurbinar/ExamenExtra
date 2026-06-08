@@ -22,8 +22,3 @@ dns.setServers(['8.8.8.8', '8.8.4.4']);
 
 La he dejado comentada para que no te de error al compilarlo en tu maquina.
 
-
-Variables de entorno (.env)
-
-MONGO_URL=mongodb+srv://aurbinar:alberto55@cluster0.7g3pqya.mongodb.net/
-SUPER_SECRETO=alberto55
